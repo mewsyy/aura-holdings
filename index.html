@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA CAPITAL GROUP | Institutional Brokerage & Holding Infrastructure</title>
+  <meta name="description" content="AURA Capital Group operates institutional multi-asset prime brokerage, global custody, algorithmic execution, and clearing infrastructure for hedge funds and family offices.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='9' fill='%23121314'/></svg>">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- Static Top Navigation Bar -->
+  <header class="header-fixed-wrap">
+    <nav class="nav-island" id="navIsland">
+      <div class="brand-logo-wrap">
+        <div class="brand-symbol">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" stroke-width="1.2"/>
+            <path d="M12 3 L12 21 M3 12 L21 12" stroke-width="0.8" stroke-dasharray="2 2"/>
+            <circle cx="12" cy="12" r="3" fill="#121314"/>
+          </svg>
+        </div>
+        <span class="brand-text">AURA</span>
+        <span class="brand-subtext">HOLDINGS</span>
+      </div>
+
+      <div class="nav-links">
+        <a href="#structure" class="nav-link-item">Holding Structure</a>
+        <a href="#liquidity" class="nav-link-item">Live Liquidity</a>
+        <a href="#venues" class="nav-link-item">Market Venues</a>
+        <a href="#margin" class="nav-link-item">Margin Simulator</a>
+        <a href="#execution" class="nav-link-item">Colocation Matrix</a>
+        <a href="#governance" class="nav-link-item">Governance</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="btn-primary nav-cta-btn" data-open-modal>
+          <span>Institutional Access</span>
+          <div class="btn-icon-wrapper">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </div>
+        </button>
+        <button class="mobile-menu-trigger" id="mobileNavTrigger" aria-label="Toggle navigation">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="container">
+      <div class="hero-meta-row">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Consolidated Capital: $4.85B Tier-1 Equity</span>
+        </div>
+        <div class="badge-tag badge-neutral">
+          <span>Direct Market Access &bull; 120+ Global Venues</span>
+        </div>
+      </div>
+
+      <div class="hero-headline-block">
+        <h1 class="headline-hero">
+          Institutional brokerage infrastructure, <em>engineered for precision capital</em>.
+        </h1>
+      </div>
+
+      <div class="hero-lead-row">
+        <p class="lead-text">
+          AURA Capital Group operates regulated prime services, segregated custody, and algorithmic execution architectures for institutional funds, family offices, and market makers worldwide.
+        </p>
+
+        <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap;">
+          <button class="btn-primary" data-open-modal>
+            <span>Request Prime Account</span>
+            <div class="btn-icon-wrapper">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+              </svg>
+            </div>
+          </button>
+          <a href="#structure" class="btn-secondary">Explore Group</a>
+        </div>
+      </div>
+
+      <!-- Hero Key Metrics Strip -->
+      <div class="hero-stats-strip">
+        <div class="stat-card-micro">
+          <div class="stat-label">Assets Under Custody</div>
+          <div class="stat-number">$42.8B</div>
+          <div class="stat-meta">Tier-1 segregated accounts</div>
+        </div>
+        <div class="stat-card-micro">
+          <div class="stat-label">Average Execution Latency</div>
+          <div class="stat-number">0.42 ms</div>
+          <div class="stat-meta">Equinix NY4 / LD4 cross-connect</div>
+        </div>
+        <div class="stat-card-micro">
+          <div class="stat-label">Market Venues</div>
+          <div class="stat-number">120+</div>
+          <div class="stat-meta">Equities, FX, Fixed Income, Derivatives</div>
+        </div>
+        <div class="stat-card-micro">
+          <div class="stat-label">Capital Adequacy Ratio</div>
+          <div class="stat-number">28.4%</div>
+          <div class="stat-meta">Basel III compliant reserves</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Live Liquidity Visualizer, Canvas Depth Chart & Time/Sales Tape -->
+  <section id="liquidity" class="section-spacing" style="background-color: var(--bg-surface);">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 20px;">
+        <div style="max-width: 680px;">
+          <div class="eyebrow" style="margin-bottom: 8px;">
+            <span class="eyebrow-dot"></span>
+            <span>Smart Order Routing &bull; Deep Book</span>
+          </div>
+          <h2 class="headline-section">
+            Real-time liquidity depth and <em>institutional price discovery</em>
+          </h2>
+        </div>
+
+        <!-- Live Telemetry Badges -->
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <div class="badge-tag badge-neutral"><span style="color: var(--text-tertiary);">24H VOL:</span> <strong id="metric24hVol" style="color: var(--text-primary);">$4.82B</strong></div>
+          <div class="badge-tag badge-neutral"><span style="color: var(--text-tertiary);">24H HIGH:</span> <strong id="metric24hHigh" style="color: var(--text-primary);">1.0892</strong></div>
+          <div class="badge-tag badge-neutral"><span style="color: var(--text-tertiary);">24H LOW:</span> <strong id="metric24hLow" style="color: var(--text-primary);">1.0815</strong></div>
+        </div>
+      </div>
+
+      <!-- Controls Row: Asset Selector + Chart Mode Switcher -->
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 20px;">
+        <div class="asset-selection-row" style="max-width: 560px; margin-bottom: 0;">
+          <button class="asset-tier-pill selected" data-instrument-btn="EURUSD">EUR / USD (DMA)</button>
+          <button class="asset-tier-pill" data-instrument-btn="SPX">S&amp;P 500 E-mini</button>
+          <button class="asset-tier-pill" data-instrument-btn="US10Y">US 10Y Note</button>
+          <button class="asset-tier-pill" data-instrument-btn="BTC">BTC Institutional</button>
+        </div>
+
+        <div style="display: flex; gap: 6px; align-items: center;">
+          <div class="chart-view-toggle">
+            <button class="chart-toggle-btn active" data-chart-mode="depth">Liquidity Depth</button>
+            <button class="chart-toggle-btn" data-chart-mode="price">Live Spline Flow</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visualizer Grid -->
+      <div class="orderbook-grid">
+        <!-- Left Panel: Main 60 FPS Canvas Chart -->
+        <div class="orderbook-panel">
+          <div class="panel-header-row">
+            <div>
+              <span class="meta-code" style="color: var(--text-tertiary);" id="chartTypeLabel">MARKET DEPTH &bull; BÉZIER PROFILE</span>
+              <div style="font-weight: 500; font-size: 1.05rem; margin-top: 2px;" id="chartSubLabel">Cumulative Liquidity Distribution</div>
+            </div>
+            <div style="display: flex; gap: 8px; align-items: center;">
+              <span class="badge-tag badge-green">Ultra-Precision 60 FPS</span>
+            </div>
+          </div>
+
+          <div class="depth-canvas-wrap" style="height: 340px; position: relative;">
+            <canvas id="depthCanvas"></canvas>
+            <div id="chartTooltip" class="chart-tooltip-floating"></div>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; margin-top: 14px; font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-tertiary);">
+            <span id="chartFooterLeft">&larr; Cumulative Buy Orders ($ Size)</span>
+            <span id="chartFooterMid">Interactive probe: move cursor over canvas</span>
+            <span id="chartFooterRight">Cumulative Sell Orders ($ Size) &rarr;</span>
+          </div>
+        </div>
+
+        <!-- Right Panel: Combined Order Flow & Time and Sales -->
+        <div class="orderbook-panel">
+          <div class="panel-header-row">
+            <div>
+              <span class="meta-code" style="color: var(--text-tertiary);">LIVE ORDER FLOW</span>
+              <div style="font-weight: 500; font-size: 0.95rem; margin-top: 2px;">Top 8 Book Levels</div>
+            </div>
+            <div class="meta-code" id="liveMidPriceVal" style="font-weight: 500; font-size: 0.9rem;">1.08420</div>
+          </div>
+
+          <div class="spread-indicator-box" style="margin-top: 0; margin-bottom: 10px;">
+            <span style="color: var(--text-tertiary);">Effective Spread:</span>
+            <span id="liveSpreadVal" style="font-weight: 500; color: var(--text-primary);">0.00002 (0.18 bps)</span>
+          </div>
+
+          <div class="orderbook-table-wrap">
+            <div>
+              <table class="ob-table">
+                <thead>
+                  <tr>
+                    <th>Bid Price</th>
+                    <th style="text-align: right;">Size</th>
+                  </tr>
+                </thead>
+                <tbody id="bidsTableBody">
+                  <!-- Injected via orderbook.js -->
+                </tbody>
+              </table>
+            </div>
+            <div>
+              <table class="ob-table">
+                <thead>
+                  <tr>
+                    <th>Ask Price</th>
+                    <th style="text-align: right;">Size</th>
+                  </tr>
+                </thead>
+                <tbody id="asksTableBody">
+                  <!-- Injected via orderbook.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Time & Sales Block Stream inside right column -->
+          <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-light);">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+              <span class="meta-code" style="font-size: 0.7rem; color: var(--text-tertiary);">RECENT BLOCK FILLS (TIME &amp; SALES)</span>
+              <span class="eyebrow-dot"></span>
+            </div>
+            <div class="tape-list-wrap" id="liveTapeList" style="max-height: 110px; overflow: hidden;">
+              <!-- Injected via orderbook.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1b: Market Venues Connectivity Matrix (Enriching Space) -->
+  <section id="venues" class="section-spacing-sm">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px;">
+        <div>
+          <div class="eyebrow" style="margin-bottom: 6px;">
+            <span class="eyebrow-dot"></span>
+            <span>Exchange Connectivity</span>
+          </div>
+          <h3 class="headline-card" style="font-size: 1.5rem;">Direct Gateway Venues</h3>
+        </div>
+        <span class="meta-code" style="color: var(--text-tertiary);">STATUS: ALL GATEWAYS OPERATIONAL (100% SLA)</span>
+      </div>
+
+      <div class="venue-connectivity-grid">
+        <div class="venue-card-micro">
+          <div class="venue-header-row">
+            <span class="venue-name">CME Group</span>
+            <span class="badge-tag badge-green" style="font-size: 0.62rem; padding: 1px 6px;">LIVE</span>
+          </div>
+          <div class="meta-code" style="font-size: 0.72rem; color: var(--text-tertiary);">Futures &amp; Options</div>
+          <div class="venue-latency" style="margin-top: 6px;">0.18 ms latency</div>
+        </div>
+
+        <div class="venue-card-micro">
+          <div class="venue-header-row">
+            <span class="venue-name">NYSE Arca</span>
+            <span class="badge-tag badge-green" style="font-size: 0.62rem; padding: 1px 6px;">LIVE</span>
+          </div>
+          <div class="meta-code" style="font-size: 0.72rem; color: var(--text-tertiary);">Equities &amp; ETFs</div>
+          <div class="venue-latency" style="margin-top: 6px;">0.12 ms latency</div>
+        </div>
+
+        <div class="venue-card-micro">
+          <div class="venue-header-row">
+            <span class="venue-name">LSE Group</span>
+            <span class="badge-tag badge-green" style="font-size: 0.62rem; padding: 1px 6px;">LIVE</span>
+          </div>
+          <div class="meta-code" style="font-size: 0.72rem; color: var(--text-tertiary);">UK &amp; International</div>
+          <div class="venue-latency" style="margin-top: 6px;">0.15 ms latency</div>
+        </div>
+
+        <div class="venue-card-micro">
+          <div class="venue-header-row">
+            <span class="venue-name">Deutsche Börse</span>
+            <span class="badge-tag badge-green" style="font-size: 0.62rem; padding: 1px 6px;">LIVE</span>
+          </div>
+          <div class="meta-code" style="font-size: 0.72rem; color: var(--text-tertiary);">XETRA &amp; Eurex</div>
+          <div class="venue-latency" style="margin-top: 6px;">0.22 ms latency</div>
+        </div>
+
+        <div class="venue-card-micro">
+          <div class="venue-header-row">
+            <span class="venue-name">Tokyo (TSE)</span>
+            <span class="badge-tag badge-green" style="font-size: 0.62rem; padding: 1px 6px;">LIVE</span>
+          </div>
+          <div class="meta-code" style="font-size: 0.72rem; color: var(--text-tertiary);">Arrowhead Cash</div>
+          <div class="venue-latency" style="margin-top: 6px;">0.28 ms latency</div>
+        </div>
+
+        <div class="venue-card-micro">
+          <div class="venue-header-row">
+            <span class="venue-name">SGX Reach</span>
+            <span class="badge-tag badge-green" style="font-size: 0.62rem; padding: 1px 6px;">LIVE</span>
+          </div>
+          <div class="meta-code" style="font-size: 0.72rem; color: var(--text-tertiary);">Pan-Asian DMA</div>
+          <div class="venue-latency" style="margin-top: 6px;">0.31 ms latency</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Holding Subsidiaries Switchboard -->
+  <section id="structure" class="section-spacing">
+    <div class="container">
+      <div style="max-width: 760px;">
+        <div class="eyebrow" style="margin-bottom: 8px;">
+          <span class="eyebrow-dot"></span>
+          <span>Consolidated Enterprise</span>
+        </div>
+        <h2 class="headline-section">
+          Four specialized subsidiaries, <em>one unified capital foundation</em>
+        </h2>
+        <p class="lead-text" style="margin-top: 8px;">
+          Our holding company separates execution, custody, quantitative technology, and private wealth management into dedicated regulated operating entities.
+        </p>
+      </div>
+
+      <div class="subsidiaries-switchboard">
+        <!-- Switchboard Tabs -->
+        <div class="subsidiaries-nav-tabs">
+          <button class="sub-tab-btn active" data-target-tab="tab-prime">01. AURA Prime Brokerage</button>
+          <button class="sub-tab-btn" data-target-tab="tab-custody">02. AURA Clear &amp; Custody</button>
+          <button class="sub-tab-btn" data-target-tab="tab-quant">03. AURA Quant Technologies</button>
+          <button class="sub-tab-btn" data-target-tab="tab-wealth">04. AURA Private Wealth</button>
+        </div>
+
+        <!-- Panel 1: Prime Brokerage -->
+        <div class="subsidiary-content-panel active" id="tab-prime">
+          <div class="outer-bezel">
+            <div class="inner-core">
+              <div class="badge-tag badge-blue" style="width: fit-content; margin-bottom: 14px;">Core Execution Division</div>
+              <h3 class="headline-card" style="font-size: 1.55rem;">Multi-Asset Direct Market Access (DMA)</h3>
+              <p style="color: var(--text-secondary); margin-top: 10px; font-size: 0.92rem;">
+                Unified prime accounts offering cross-margining across global equities, exchange-traded derivatives, sovereign fixed income, and spot foreign exchange.
+              </p>
+              
+              <div class="sub-feature-list">
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Single Multi-Currency Account:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">Fund and trade in 28 currencies with auto-collateral conversion.</div>
+                  </div>
+                </div>
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Securities Lending &amp; Hard-to-Borrow Desk:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">Automated real-time inventory locator across 40,000+ global equity symbols.</div>
+                  </div>
+                </div>
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Capital Introduction Program:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">Direct introductions between qualifying fund managers and institutional allocators.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sub-spec-card">
+            <span class="meta-code" style="color: var(--text-tertiary);">DIVISIONAL METRICS</span>
+            <div class="spec-matrix-grid">
+              <div class="spec-matrix-item">
+                <div class="label">Connected Venues</div>
+                <div class="val">120+ Exchanges</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Tradable Instruments</div>
+                <div class="val">1,850,000+</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Leverage Multiplier</div>
+                <div class="val">Up to 20x Portfolio</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Reporting Standards</div>
+                <div class="val">MiFID II / EMIR Ready</div>
+              </div>
+            </div>
+            <div style="margin-top: 20px; text-align: right;">
+              <button class="btn-primary" data-open-modal>
+                <span>Inquire Prime Terms</span>
+                <div class="btn-icon-wrapper">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                  </svg>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Clear & Custody -->
+        <div class="subsidiary-content-panel" id="tab-custody">
+          <div class="outer-bezel">
+            <div class="inner-core">
+              <div class="badge-tag badge-green" style="width: fit-content; margin-bottom: 14px;">Safekeeping Division</div>
+              <h3 class="headline-card" style="font-size: 1.55rem;">Segregated Institutional Custody</h3>
+              <p style="color: var(--text-secondary); margin-top: 10px; font-size: 0.92rem;">
+                Complete asset segregation held exclusively with Tier-1 global custodians (BNY Mellon, State Street, Euroclear) with daily independent third-party reconciliation.
+              </p>
+              <div class="sub-feature-list">
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Bankruptcy-Remote Structuring:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">Client assets remain completely isolated from holding balance sheet obligations.</div>
+                  </div>
+                </div>
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Tri-Party Collateral Management:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">Automated collateral optimization to reduce cash drag and financing spreads.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sub-spec-card">
+            <span class="meta-code" style="color: var(--text-tertiary);">CUSTODY SPECIFICATIONS</span>
+            <div class="spec-matrix-grid">
+              <div class="spec-matrix-item">
+                <div class="label">Assets in Custody</div>
+                <div class="val">$42.8B USD</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Custodial Partners</div>
+                <div class="val">Tier-1 Global Banks</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Audit Frequency</div>
+                <div class="val">Daily Tri-Party Sync</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Insurance Coverage</div>
+                <div class="val">Lloyd's Syndicated</div>
+              </div>
+            </div>
+            <div style="margin-top: 20px; text-align: right;">
+              <button class="btn-primary" data-open-modal>
+                <span>Custody Due Diligence</span>
+                <div class="btn-icon-wrapper">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                  </svg>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Quant Tech -->
+        <div class="subsidiary-content-panel" id="tab-quant">
+          <div class="outer-bezel">
+            <div class="inner-core">
+              <div class="badge-tag badge-amber" style="width: fit-content; margin-bottom: 14px;">Infrastructure &amp; Algorithms</div>
+              <h3 class="headline-card" style="font-size: 1.55rem;">Low-Latency FIX 4.4 / REST Engine</h3>
+              <p style="color: var(--text-secondary); margin-top: 10px; font-size: 0.92rem;">
+                Proprietary Smart Order Routing (SOR) engine processing over 180,000 messages per second with deterministic microsecond jitter bounds.
+              </p>
+              <div class="sub-feature-list">
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Direct Fiber Colocation:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">Cross-connects available inside Equinix NY4, LD4, and TY3.</div>
+                  </div>
+                </div>
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Algorithmic Execution Suite:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">VWAP, TWAP, Implementation Shortfall, and Stealth Iceberg algorithms.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sub-spec-card">
+            <span class="meta-code" style="color: var(--text-tertiary);">SYSTEM BENCHMARKS</span>
+            <div class="spec-matrix-grid">
+              <div class="spec-matrix-item">
+                <div class="label">Internal SOR Latency</div>
+                <div class="val">&lt; 140 Microseconds</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Throughput Capacity</div>
+                <div class="val">180k Orders / Sec</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Uptime SLA</div>
+                <div class="val">99.999% Redundant</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">API Formats</div>
+                <div class="val">FIX, ITCH, WebSocket</div>
+              </div>
+            </div>
+            <div style="margin-top: 20px; text-align: right;">
+              <button class="btn-primary" data-open-modal>
+                <span>Request API Docs</span>
+                <div class="btn-icon-wrapper">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                  </svg>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 4: Private Wealth -->
+        <div class="subsidiary-content-panel" id="tab-wealth">
+          <div class="outer-bezel">
+            <div class="inner-core">
+              <div class="badge-tag badge-neutral" style="width: fit-content; margin-bottom: 14px;">Family Office Solutions</div>
+              <h3 class="headline-card" style="font-size: 1.55rem;">Bespoke Family Office Advisory</h3>
+              <p style="color: var(--text-secondary); margin-top: 10px; font-size: 0.92rem;">
+                Custom holding vehicle management, multi-generational succession structuring, and private placement market access for ultra-high-net-worth principals.
+              </p>
+              <div class="sub-feature-list">
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Private Credit &amp; Pre-IPO Access:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">Direct syndication opportunities in non-public institutional paper.</div>
+                  </div>
+                </div>
+                <div class="sub-feature-item">
+                  <div class="sub-feature-icon">&#10003;</div>
+                  <div>
+                    <strong style="font-size: 0.88rem; font-weight: 500;">Multi-Jurisdictional Tax Reporting:</strong>
+                    <div style="font-size: 0.82rem; color: var(--text-secondary);">Consolidated global balance sheet ledgers compatible with Swiss and UK trusts.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sub-spec-card">
+            <span class="meta-code" style="color: var(--text-tertiary);">PORTFOLIO THRESHOLDS</span>
+            <div class="spec-matrix-grid">
+              <div class="spec-matrix-item">
+                <div class="label">Minimum Mandate</div>
+                <div class="val">$10.0M Liquid</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Custody Jurisdiction</div>
+                <div class="val">Zurich, London, NY</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Dedicated Banker</div>
+                <div class="val">Senior Partner Tier</div>
+              </div>
+              <div class="spec-matrix-item">
+                <div class="label">Fiduciary Status</div>
+                <div class="val">Fee-Only Pure Model</div>
+              </div>
+            </div>
+            <div style="margin-top: 20px; text-align: right;">
+              <button class="btn-primary" data-open-modal>
+                <span>Private Consultation</span>
+                <div class="btn-icon-wrapper">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                  </svg>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Interactive Margin & Financing Calculator -->
+  <section id="margin" class="section-spacing" style="background-color: var(--bg-surface);">
+    <div class="container">
+      <div style="max-width: 760px;">
+        <div class="eyebrow" style="margin-bottom: 8px;">
+          <span class="eyebrow-dot"></span>
+          <span>Capital Efficiency Engine</span>
+        </div>
+        <h2 class="headline-section">
+          Simulate cross-collateral margin and <em>tiered financing rates</em>
+        </h2>
+        <p class="lead-text" style="margin-top: 8px;">
+          Model leverage limits, maintenance margin thresholds, and tiered overnight borrowing spreads based on total holding capitalization.
+        </p>
+      </div>
+
+      <div class="calculator-layout">
+        <!-- Controls Side -->
+        <div class="outer-bezel">
+          <div class="inner-core">
+            <div class="calc-controls-panel">
+              <!-- Asset Class Selector -->
+              <div class="calc-input-group">
+                <label class="calc-label">Asset Class Segment</label>
+                <div class="asset-selection-row">
+                  <button class="asset-tier-pill selected" data-asset-tier="equities">Equities</button>
+                  <button class="asset-tier-pill" data-asset-tier="fx">G10 FX</button>
+                  <button class="asset-tier-pill" data-asset-tier="bonds">Sovereign Debt</button>
+                  <button class="asset-tier-pill" data-asset-tier="derivatives">Derivatives</button>
+                </div>
+              </div>
+
+              <!-- Portfolio Slider -->
+              <div class="calc-input-group">
+                <div class="calc-label-row">
+                  <label class="calc-label" for="portfolioValueSlider">Account Net Asset Value (NAV)</label>
+                  <span class="calc-value-display" id="portfolioValueDisplay">$2.50M</span>
+                </div>
+                <input type="range" class="range-slider" id="portfolioValueSlider" min="250000" max="25000000" step="250000" value="2500000">
+                <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-tertiary);">
+                  <span>$250k</span>
+                  <span>$10M</span>
+                  <span>$25M+</span>
+                </div>
+              </div>
+
+              <!-- Leverage Slider -->
+              <div class="calc-input-group">
+                <div class="calc-label-row">
+                  <label class="calc-label" for="leverageSlider">Target Leverage Multiplier</label>
+                  <span class="calc-value-display" id="leverageDisplay">3.0x</span>
+                </div>
+                <input type="range" class="range-slider" id="leverageSlider" min="1" max="6.6" step="0.2" value="3.0">
+                <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-tertiary);">
+                  <span>1.0x (Cash)</span>
+                  <span>3.0x</span>
+                  <span>Max Regulated</span>
+                </div>
+              </div>
+
+              <!-- Benefit Box -->
+              <div style="padding: 12px 16px; background-color: var(--bg-surface-subtle); border-radius: var(--radius-md); border: 1px solid var(--border-light); font-size: 0.78rem; color: var(--text-secondary);">
+                <strong>Volume Tier Benefit:</strong> Accounts exceeding $5M receive automated 40 bps discount below benchmark SOFR spreads.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Output Summary Side -->
+        <div class="calc-summary-panel">
+          <div>
+            <span class="meta-code" style="color: var(--text-tertiary);">CAPITAL METRICS MATRIX</span>
+            <div style="margin-top: 14px;">
+              <div class="calc-summary-row">
+                <span style="color: var(--text-secondary); font-size: 0.88rem;">Total Gross Exposure</span>
+                <span class="calc-highlight-number" id="calcGrossExposure">$7.50M</span>
+              </div>
+              <div class="calc-summary-row">
+                <span style="color: var(--text-secondary); font-size: 0.88rem;">Initial Margin Requirement</span>
+                <span style="font-family: var(--font-mono); font-weight: 500; font-size: 1.1rem;" id="calcMarginReq">$1.12M</span>
+              </div>
+              <div class="calc-summary-row">
+                <span style="color: var(--text-secondary); font-size: 0.88rem;">Maintenance Margin Buffer</span>
+                <span style="font-family: var(--font-mono); font-weight: 500; font-size: 1.1rem;" id="calcMaintenanceMargin">$843k</span>
+              </div>
+              <div class="calc-summary-row">
+                <span style="color: var(--text-secondary); font-size: 0.88rem;">Effective Borrowing Spread</span>
+                <span style="font-family: var(--font-mono); font-weight: 500; font-size: 1.1rem; color: #15803D;" id="calcEffectiveRate">4.80%</span>
+              </div>
+              <div class="calc-summary-row">
+                <span style="color: var(--text-secondary); font-size: 0.88rem;">Estimated Overnight Cost</span>
+                <span style="font-family: var(--font-mono); font-size: 0.95rem;" id="calcDailyCost">$667 / day</span>
+              </div>
+              <div class="calc-summary-row">
+                <span style="color: var(--text-secondary); font-size: 0.88rem;">Capital Efficiency Factor</span>
+                <span class="badge-tag badge-green" id="calcEfficiencyFactor">3.0x Multiplier</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 20px;">
+            <button class="btn-primary" style="width: 100%; justify-content: center;" data-open-modal>
+              <span>Lock Margin Schedule</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Global Latency Matrix & Colocation Routing -->
+  <section id="execution" class="section-spacing">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px;">
+        <div style="max-width: 680px;">
+          <div class="eyebrow" style="margin-bottom: 8px;">
+            <span class="eyebrow-dot"></span>
+            <span>Global Colocation Architecture</span>
+          </div>
+          <h2 class="headline-section">
+            Deterministic execution across <em>primary financial hubs</em>
+          </h2>
+          <p class="lead-text" style="margin-top: 8px;">
+            Dedicated dark-fiber lines connecting Equinix NY4, LD4, TY3, and SG1 data centers with real-time routing diagnostics.
+          </p>
+        </div>
+
+        <div style="display: flex; gap: 8px;">
+          <button class="asset-tier-pill selected" data-route-key="ny4-ld4">NY4 &harr; LD4</button>
+          <button class="asset-tier-pill" data-route-key="ny4-ty3">NY4 &harr; TY3</button>
+          <button class="asset-tier-pill" data-route-key="ld4-sg1">LD4 &harr; SG1</button>
+        </div>
+      </div>
+
+      <!-- Latency Matrix Card -->
+      <div class="latency-matrix-card">
+        <table class="latency-table">
+          <thead>
+            <tr>
+              <th>Routing Origin</th>
+              <th>Destination Hub</th>
+              <th>Local Cross-Connect</th>
+              <th>Inter-Hub Transit</th>
+              <th>Order Fill Rate</th>
+              <th>Hardware Jitter</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="hub-badge">
+                  <span class="eyebrow-dot"></span>
+                  <strong id="routeFrom">Equinix NY4 (Secaucus, US)</strong>
+                </div>
+              </td>
+              <td id="routeTo">Equinix LD4 (Slough, UK)</td>
+              <td class="speed-metric" id="routeCrossConnect">0.12 ms (Local SOR)</td>
+              <td style="font-family: var(--font-mono); font-weight: 500;" id="routeTotalLatency">33.40 ms (Dark Fiber)</td>
+              <td style="font-family: var(--font-mono); color: #15803D;" id="routeFillRate">99.99%</td>
+              <td style="font-family: var(--font-mono); color: var(--text-secondary);" id="routeJitter">1.8 &micro;s</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Live Heartbeat Ping Badges -->
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px;">
+        <div class="card-editorial" style="padding: 14px 18px;">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-size: 0.78rem; font-family: var(--font-mono); color: var(--text-tertiary);">EQUINIX NY4 PING</span>
+            <span class="speed-metric" id="nyPingVal">0.39 ms</span>
+          </div>
+        </div>
+        <div class="card-editorial" style="padding: 14px 18px;">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-size: 0.78rem; font-family: var(--font-mono); color: var(--text-tertiary);">EQUINIX LD4 PING</span>
+            <span class="speed-metric" id="ldPingVal">0.43 ms</span>
+          </div>
+        </div>
+        <div class="card-editorial" style="padding: 14px 18px;">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-size: 0.78rem; font-family: var(--font-mono); color: var(--text-tertiary);">EQUINIX TY3 PING</span>
+            <span class="speed-metric" id="tyPingVal">0.52 ms</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Governance & Regulatory Framework Bento -->
+  <section id="governance" class="section-spacing" style="background-color: var(--bg-surface);">
+    <div class="container">
+      <div style="max-width: 760px;">
+        <div class="eyebrow" style="margin-bottom: 8px;">
+          <span class="eyebrow-dot"></span>
+          <span>Institutional Safety Standards</span>
+        </div>
+        <h2 class="headline-section">
+          Capital adequacy and <em>regulatory transparency</em>
+        </h2>
+        <p class="lead-text" style="margin-top: 8px;">
+          Operating under strict international prudential supervision with multi-jurisdictional compliance protocols and independent external audits.
+        </p>
+      </div>
+
+      <div class="bento-governance-grid">
+        <!-- Bento Card 1 -->
+        <div class="outer-bezel">
+          <div class="inner-core bento-gov-card">
+            <div>
+              <div class="badge-tag badge-blue" style="width: fit-content; margin-bottom: 14px;">Capital Reserve</div>
+              <h3 class="headline-card">Tier-1 Equity Cushion</h3>
+              <p style="color: var(--text-secondary); font-size: 0.88rem; margin-top: 8px;">
+                Holding group maintains $4.85B in consolidated equity, exceeding Basel III minimum capital adequacy requirements by 2.4x.
+              </p>
+            </div>
+            <div style="padding-top: 14px; border-top: 1px solid var(--border-light); font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-primary);">
+              Audited by Ernst &amp; Young LLP
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento Card 2 -->
+        <div class="outer-bezel">
+          <div class="inner-core bento-gov-card">
+            <div>
+              <div class="badge-tag badge-green" style="width: fit-content; margin-bottom: 14px;">Asset Segregation</div>
+              <h3 class="headline-card">Tri-Party Safekeeping</h3>
+              <p style="color: var(--text-secondary); font-size: 0.88rem; margin-top: 8px;">
+                Client cash and securities remain strictly off-balance-sheet in segregated accounts with Tier-1 global institutions.
+              </p>
+            </div>
+            <div style="padding-top: 14px; border-top: 1px solid var(--border-light); font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-primary);">
+              Daily Independent Ledger Sync
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento Card 3 -->
+        <div class="outer-bezel">
+          <div class="inner-core bento-gov-card">
+            <div>
+              <div class="badge-tag badge-amber" style="width: fit-content; margin-bottom: 14px;">Risk Controls</div>
+              <h3 class="headline-card">Real-Time Risk Engine</h3>
+              <p style="color: var(--text-secondary); font-size: 0.88rem; margin-top: 8px;">
+                Continuous sub-millisecond portfolio stress testing with automated margin calls and algorithmic liquidation safeguards.
+              </p>
+            </div>
+            <div style="padding-top: 14px; border-top: 1px solid var(--border-light); font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-primary);">
+              Monte Carlo Multi-Shock Matrix
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Redesigned Symmetrical & Centered Institutional CTA Card -->
+  <section class="section-spacing-sm">
+    <div class="container">
+      <div class="outer-bezel">
+        <div class="inner-core" style="padding: clamp(36px, 5vw, 60px);">
+          <div class="cta-banner-centered">
+            <div class="badge-tag badge-neutral" style="margin-bottom: 14px;">Institutional Onboarding</div>
+            <h2 class="headline-card" style="font-size: clamp(1.8rem, 3.2vw, 2.6rem); max-width: 680px; line-height: 1.2;">
+              Ready to configure your institutional prime account?
+            </h2>
+            <p style="color: var(--text-secondary); margin-top: 12px; font-size: 0.95rem; max-width: 620px;">
+              Connect directly with our senior prime brokerage relationship team to review custom cross-margin schedules, colocation connectivity, and FIX API integration.
+            </p>
+
+            <div class="cta-actions-centered">
+              <button class="btn-primary" style="padding: 12px 18px 12px 26px; font-size: 0.92rem;" data-open-modal>
+                <span>Submit Account Application</span>
+                <div class="btn-icon-wrapper" style="width: 34px; height: 34px;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                  </svg>
+                </div>
+              </button>
+              <button class="btn-secondary" style="padding: 12px 24px;" data-open-modal>
+                <span>Schedule Consultation</span>
+              </button>
+            </div>
+
+            <div class="cta-guarantee-row">
+              <span>&bull; No Retail Lockups</span>
+              <span>&bull; Tier-1 Segregated Custody</span>
+              <span>&bull; 2-Hour Partner SLA</span>
+              <span>&bull; Full MiFID II / EMIR Compliance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial Footer -->
+  <footer class="editorial-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <div class="brand-logo-wrap" style="margin-bottom: 14px;">
+            <div class="brand-symbol">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" stroke-width="1.2"/>
+                <circle cx="12" cy="12" r="3" fill="#121314"/>
+              </svg>
+            </div>
+            <span class="brand-text">AURA</span>
+            <span class="brand-subtext">HOLDINGS</span>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); max-width: 320px; line-height: 1.6;">
+            AURA Capital Group is a global holding enterprise providing institutional market access, clearing, custody, and financial technology infrastructure.
+          </p>
+          <div style="margin-top: 18px; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-tertiary);">
+            LEI: 549300AURA77892X019
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Subsidiaries</div>
+          <div class="footer-links-list">
+            <a href="#structure" class="footer-link">AURA Prime Brokerage</a>
+            <a href="#structure" class="footer-link">AURA Clear &amp; Custody</a>
+            <a href="#structure" class="footer-link">AURA Quant Technologies</a>
+            <a href="#structure" class="footer-link">AURA Private Wealth</a>
+            <a href="#structure" class="footer-link">Capital Introduction</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Technology</div>
+          <div class="footer-links-list">
+            <a href="#venues" class="footer-link">Market Venues Matrix</a>
+            <a href="#execution" class="footer-link">FIX 4.4 / 5.0 SP2 Gateway</a>
+            <a href="#execution" class="footer-link">Binary ITCH / OUCH Feed</a>
+            <a href="#execution" class="footer-link">Smart Order Routing (SOR)</a>
+            <a href="#execution" class="footer-link">Equinix Colocation Matrix</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Holding Governance</div>
+          <div class="footer-links-list">
+            <a href="#governance" class="footer-link">Audited Financials</a>
+            <a href="#governance" class="footer-link">Regulatory Registrations</a>
+            <a href="#governance" class="footer-link">Best Execution Policy</a>
+            <a href="#governance" class="footer-link">Pillar 3 Disclosures</a>
+            <a href="#governance" class="footer-link">Whistleblower Framework</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-disclosures">
+        <p style="margin-bottom: 10px;">
+          <strong>Regulatory Notice:</strong> AURA Capital Group operates through regulated subsidiaries across key global financial centers. Services are offered exclusively to institutional clients, eligible counterparties, and qualified professional investors as defined under applicable jurisdictional statutes.
+        </p>
+        <p>
+          &copy; 2026 AURA Capital Group Holding Ltd. All rights reserved. Registered office: 100 Bishopsgate, London EC2N 4AG, United Kingdom.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Institutional Onboarding Application Modal -->
+  <div class="modal-overlay" id="institutionalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-window">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px;">
+        <div>
+          <div class="badge-tag badge-neutral" style="margin-bottom: 8px;">Private Mandate</div>
+          <h3 id="modalTitle" style="font-size: 1.4rem; font-weight: 400;">Request Institutional Access</h3>
+        </div>
+        <button class="modal-close-btn" data-close-modal aria-label="Close dialog">&times;</button>
+      </div>
+
+      <form id="institutionalForm">
+        <div class="form-group">
+          <label class="form-label" for="entityName">Institution / Fund Legal Name</label>
+          <input type="text" id="entityName" class="form-input" placeholder="e.g. Meridian Quantitative Capital Ltd" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="clientType">Client Classification</label>
+          <select id="clientType" class="form-select" required>
+            <option value="">Select Entity Structure...</option>
+            <option value="hedge_fund">Hedge Fund / Asset Manager</option>
+            <option value="family_office">Single / Multi Family Office</option>
+            <option value="prop_firm">Proprietary Trading Group</option>
+            <option value="bank_broker">Bank / Introducing Broker</option>
+            <option value="corp_treasury">Corporate Treasury</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="navRange">Estimated Target Capital / NAV</label>
+          <select id="navRange" class="form-select" required>
+            <option value="">Select Capital Tier...</option>
+            <option value="tier_1">$1M to $5M USD</option>
+            <option value="tier_2">$5M to $25M USD</option>
+            <option value="tier_3">$25M to $100M USD</option>
+            <option value="tier_4">$100M+ USD (Custom Sovereign Tier)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="primaryInterest">Primary Services Required</label>
+          <select id="primaryInterest" class="form-select" required>
+            <option value="dma_prime">Multi-Asset DMA &amp; Prime Brokerage</option>
+            <option value="custody">Segregated Global Custody</option>
+            <option value="api_quant">Low-Latency FIX / API Routing</option>
+            <option value="wealth">Family Office Holding Advisory</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="contactEmail">Institutional Contact Email</label>
+          <input type="email" id="contactEmail" class="form-input" placeholder="partner@fund.com" required>
+        </div>
+
+        <div style="margin-top: 24px;">
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+            <span>Submit Formal Request</span>
+          </button>
+        </div>
+      </form>
+
+      <div id="modalSuccessNotice" style="display: none; text-align: center; padding: 32px 16px;">
+        <div class="badge-tag badge-green" style="margin-bottom: 16px;">Application Received</div>
+        <h4 style="font-size: 1.25rem; font-weight: 400; margin-bottom: 8px;">Mandate Registration Confirmed</h4>
+        <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Your institutional inquiry has been routed to our Senior Relationship Desk. A partner will contact your office within two business hours with preliminary documentation and FIX testing credentials.
+        </p>
+        <button class="btn-secondary" style="margin-top: 20px;" data-close-modal>Close Window</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/orderbook.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/execution-map.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
